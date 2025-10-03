@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/the-sun_medium-2-310612.mp3-05a5c56b29b282ecaecf4240430c7eaf.mp3str"
+
+[deps]
+
+source_file="res://sounds/background_music/the-sun_medium-2-310612.mp3"
+dest_files=[ "res://.import/the-sun_medium-2-310612.mp3-05a5c56b29b282ecaecf4240430c7eaf.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0

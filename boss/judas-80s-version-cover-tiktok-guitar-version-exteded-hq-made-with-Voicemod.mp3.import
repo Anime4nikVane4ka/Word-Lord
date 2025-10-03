@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/judas-80s-version-cover-tiktok-guitar-version-exteded-hq-made-with-Voicemod.mp3-3c51c545f84bc0ceccc03e52479565cb.mp3str"
+
+[deps]
+
+source_file="res://boss/judas-80s-version-cover-tiktok-guitar-version-exteded-hq-made-with-Voicemod.mp3"
+dest_files=[ "res://.import/judas-80s-version-cover-tiktok-guitar-version-exteded-hq-made-with-Voicemod.mp3-3c51c545f84bc0ceccc03e52479565cb.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0

@@ -1,0 +1,149 @@
+[gd_scene load_steps=14 format=2]
+
+[ext_resource path="res://assets/fonts/Pixelon-OGALo.ttf" type="DynamicFontData" id=1]
+[ext_resource path="res://levels/main_menu/background2.png" type="Texture" id=4]
+[ext_resource path="res://assets/fonts/GrapeSoda.ttf" type="DynamicFontData" id=5]
+[ext_resource path="res://levels/main_menu/main_menu.gd" type="Script" id=6]
+[ext_resource path="res://sounds/background_music/Determination.mp3" type="AudioStream" id=7]
+
+[sub_resource type="StyleBoxTexture" id=8]
+texture = ExtResource( 4 )
+region_rect = Rect2( 0, 0, 1920, 1200 )
+
+[sub_resource type="DynamicFont" id=7]
+size = 50
+outline_size = 3
+outline_color = Color( 0, 0, 0, 1 )
+font_data = ExtResource( 5 )
+
+[sub_resource type="DynamicFont" id=9]
+size = 20
+outline_size = 2
+outline_color = Color( 0, 0, 0, 1 )
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=2]
+size = 36
+extra_spacing_top = 7
+font_data = ExtResource( 1 )
+
+[sub_resource type="StyleBoxFlat" id=3]
+bg_color = Color( 1, 1, 1, 1 )
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color( 0, 0, 0, 0.372549 )
+shadow_size = 5
+shadow_offset = Vector2( 0, 3 )
+
+[sub_resource type="RectangleShape2D" id=1]
+extents = Vector2( 200, 43 )
+
+[sub_resource type="DynamicFont" id=4]
+size = 36
+extra_spacing_top = 7
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=5]
+size = 36
+extra_spacing_top = 7
+font_data = ExtResource( 1 )
+
+[node name="main_menu" type="Panel"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+custom_styles/panel = SubResource( 8 )
+script = ExtResource( 6 )
+
+[node name="Label" type="Label" parent="."]
+anchor_left = 0.5
+anchor_top = 0.089
+anchor_right = 0.5
+anchor_bottom = 0.108
+margin_left = -200.0
+margin_right = 200.0
+margin_bottom = 76.0
+custom_colors/font_color = Color( 0.952941, 0.952941, 0.952941, 1 )
+custom_fonts/font = SubResource( 7 )
+text = "WORD LORD"
+align = 1
+valign = 1
+
+[node name="Label2" type="Label" parent="."]
+anchor_left = 0.01
+anchor_top = 0.85
+anchor_right = 0.02
+anchor_bottom = 0.9
+margin_right = 174.0
+margin_bottom = 43.0
+custom_fonts/font = SubResource( 9 )
+text = "Version 1.0.0
+Made by Anime4nik_Vane4ka
+pisarevim2015@gmail.com"
+
+[node name="present_label" type="Label" parent="."]
+anchor_left = 0.5
+anchor_top = 0.25
+anchor_right = 0.5
+anchor_bottom = 0.37
+margin_left = -200.0
+margin_right = 200.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 2 )
+custom_styles/normal = SubResource( 3 )
+text = "Present times!"
+align = 1
+valign = 1
+
+[node name="Present_button" type="TouchScreenButton" parent="present_label"]
+position = Vector2( 200, 43 )
+shape = SubResource( 1 )
+shape_centered = false
+
+[node name="past_label" type="Label" parent="."]
+anchor_left = 0.5
+anchor_top = 0.4
+anchor_right = 0.5
+anchor_bottom = 0.52
+margin_left = -200.0
+margin_right = 200.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 4 )
+custom_styles/normal = SubResource( 3 )
+text = "Past times!"
+align = 1
+valign = 1
+
+[node name="Past_button" type="TouchScreenButton" parent="past_label"]
+position = Vector2( 200, 43 )
+shape = SubResource( 1 )
+shape_centered = false
+
+[node name="future_label" type="Label" parent="."]
+anchor_left = 0.5
+anchor_top = 0.55
+anchor_right = 0.5
+anchor_bottom = 0.67
+margin_left = -200.0
+margin_right = 200.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 5 )
+custom_styles/normal = SubResource( 3 )
+text = "Future times!"
+align = 1
+valign = 1
+
+[node name="Future_button" type="TouchScreenButton" parent="future_label"]
+position = Vector2( 200, 43 )
+shape = SubResource( 1 )
+shape_centered = false
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 7 )
+volume_db = -6.0
+autoplay = true
+
+[connection signal="pressed" from="present_label/Present_button" to="." method="present_click"]
+[connection signal="pressed" from="past_label/Past_button" to="." method="past_click"]
+[connection signal="pressed" from="future_label/Future_button" to="." method="future_click"]

@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/bubble-sound-43207 (mp3cut.net).mp3-a4e36331402bd68848122dce39cb1122.mp3str"
+
+[deps]
+
+source_file="res://sounds/effects/bubble-sound-43207 (mp3cut.net).mp3"
+dest_files=[ "res://.import/bubble-sound-43207 (mp3cut.net).mp3-a4e36331402bd68848122dce39cb1122.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/roblox-death-sound_1 (mp3cut.net).mp3-97de44866a9376c1da2da13eb5f2d5de.mp3str"
+
+[deps]
+
+source_file="res://sounds/effects/roblox-death-sound_1 (mp3cut.net).mp3"
+dest_files=[ "res://.import/roblox-death-sound_1 (mp3cut.net).mp3-97de44866a9376c1da2da13eb5f2d5de.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

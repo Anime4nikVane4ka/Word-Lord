@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/next-level-160613.mp3-72e9a02cd66cfebdb9638b0dd4da48b9.mp3str"
+
+[deps]
+
+source_file="res://sounds/effects/next-level-160613.mp3"
+dest_files=[ "res://.import/next-level-160613.mp3-72e9a02cd66cfebdb9638b0dd4da48b9.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

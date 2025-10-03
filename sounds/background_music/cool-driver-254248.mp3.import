@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/cool-driver-254248.mp3-c1d22d175a17d97c976451d993034582.mp3str"
+
+[deps]
+
+source_file="res://sounds/background_music/cool-driver-254248.mp3"
+dest_files=[ "res://.import/cool-driver-254248.mp3-c1d22d175a17d97c976451d993034582.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0

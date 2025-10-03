@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/677080__silverillusionist__healing-soft-ripple.mp3-6bf5df119b815ebcba12b1ac6bca8f61.mp3str"
+
+[deps]
+
+source_file="res://sounds/effects/677080__silverillusionist__healing-soft-ripple.mp3"
+dest_files=[ "res://.import/677080__silverillusionist__healing-soft-ripple.mp3-6bf5df119b815ebcba12b1ac6bca8f61.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

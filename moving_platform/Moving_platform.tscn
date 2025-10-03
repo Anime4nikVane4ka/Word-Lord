@@ -1,0 +1,32 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://assets/Pixel Adventure 1/Free/Terrain/Terrain (16x16).png" type="Texture" id=1]
+[ext_resource path="res://moving_platform/Moving_platform.gd" type="Script" id=2]
+
+[sub_resource type="RectangleShape2D" id=1]
+extents = Vector2( 120, 27 )
+
+[node name="Moving_platform" type="KinematicBody2D"]
+collision_mask = 6
+script = ExtResource( 2 )
+
+[node name="Sprite1_bronze" type="Sprite" parent="."]
+scale = Vector2( 5, 3.334 )
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 192, 128, 48, 16 )
+
+[node name="Sprite2_iron" type="Sprite" parent="."]
+scale = Vector2( 5, 3.334 )
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 192, 64, 48, 16 )
+
+[node name="Sprite3_gold" type="Sprite" parent="."]
+scale = Vector2( 5, 3.334 )
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 272, 128, 48, 16 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource( 1 )

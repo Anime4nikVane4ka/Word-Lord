@@ -1,0 +1,32 @@
+[gd_scene load_steps=5 format=2]
+
+[ext_resource path="res://assets/fonts/Pixelon-OGALo.ttf" type="DynamicFontData" id=1]
+[ext_resource path="res://levels/word_pos.gd" type="Script" id=2]
+
+[sub_resource type="DynamicFont" id=18]
+size = 28
+outline_size = 2
+outline_color = Color( 0, 0, 0, 1 )
+extra_spacing_top = 5
+font_data = ExtResource( 1 )
+
+[sub_resource type="RectangleShape2D" id=20]
+extents = Vector2( 70, 25 )
+
+[node name="word_pos" type="Area2D"]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource( 2 )
+
+[node name="word_pos_text" type="RichTextLabel" parent="."]
+margin_left = -100.0
+margin_top = -35.0
+margin_right = 100.0
+margin_bottom = 35.0
+custom_fonts/normal_font = SubResource( 18 )
+bbcode_enabled = true
+scroll_active = false
+deselect_on_focus_loss_enabled = false
+
+[node name="word_pos_collision" type="CollisionShape2D" parent="."]
+shape = SubResource( 20 )

@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/announcer_kill_monster_01_1.mp3-75a0ce9584e623ac14bc2243da8fb5df.mp3str"
+
+[deps]
+
+source_file="res://sounds/effects/announcer_kill_monster_01_1.mp3"
+dest_files=[ "res://.import/announcer_kill_monster_01_1.mp3-75a0ce9584e623ac14bc2243da8fb5df.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

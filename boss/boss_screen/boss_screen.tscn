@@ -1,0 +1,48 @@
+[gd_scene load_steps=7 format=2]
+
+[ext_resource path="res://assets/fonts/Pixelon-OGALo.ttf" type="DynamicFontData" id=1]
+[ext_resource path="res://assets/fonts/GrapeSoda.ttf" type="DynamicFontData" id=3]
+[ext_resource path="res://boss/boss_screen/blue.png" type="Texture" id=4]
+
+[sub_resource type="StyleBoxTexture" id=1]
+texture = ExtResource( 4 )
+region_rect = Rect2( 0, 0, 1200, 675 )
+
+[sub_resource type="DynamicFont" id=2]
+size = 44
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=3]
+size = 100
+outline_size = 3
+outline_color = Color( 0.0980392, 0.0156863, 0.827451, 1 )
+font_data = ExtResource( 3 )
+
+[node name="Boss_screen" type="CanvasLayer"]
+
+[node name="Panel" type="Panel" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+custom_styles/panel = SubResource( 1 )
+
+[node name="jump" type="RichTextLabel" parent="."]
+anchor_left = 0.3
+anchor_top = 0.6
+anchor_right = 0.7
+anchor_bottom = 0.8
+custom_fonts/normal_font = SubResource( 2 )
+bbcode_enabled = true
+bbcode_text = "[center]Double jump is now available![/center]"
+text = "Double jump is now available!"
+scroll_active = false
+
+[node name="prepare" type="RichTextLabel" parent="."]
+anchor_left = 0.12
+anchor_top = 0.1
+anchor_right = 0.9
+anchor_bottom = 0.8
+custom_fonts/normal_font = SubResource( 3 )
+bbcode_enabled = true
+bbcode_text = "[center]Prepare for final battle![/center]"
+text = "Prepare for final battle!"
+scroll_active = false

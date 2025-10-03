@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/2-33 - The Final Battle.mp3-f8a48baa9b7c89e30dfd2476629f5528.mp3str"
+
+[deps]
+
+source_file="res://boss/2-33 - The Final Battle.mp3"
+dest_files=[ "res://.import/2-33 - The Final Battle.mp3-f8a48baa9b7c89e30dfd2476629f5528.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0

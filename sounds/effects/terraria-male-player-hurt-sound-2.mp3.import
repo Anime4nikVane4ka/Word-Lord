@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/terraria-male-player-hurt-sound-2.mp3-5ac838df36d93b922e28b27e341eff2d.mp3str"
+
+[deps]
+
+source_file="res://sounds/effects/terraria-male-player-hurt-sound-2.mp3"
+dest_files=[ "res://.import/terraria-male-player-hurt-sound-2.mp3-5ac838df36d93b922e28b27e341eff2d.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0
